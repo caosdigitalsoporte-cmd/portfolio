@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caosdigitalsoporte-cmd.github.io/portfolio/sitemap.xml
